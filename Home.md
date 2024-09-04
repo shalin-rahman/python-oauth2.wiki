@@ -14,16 +14,19 @@ bash
 ## OAuth 2.0 Authorization Code Flow:
 
 ### Step 1: Redirect the user to the authorization server:
-
+python
 python
 
 `from requests_oauthlib import OAuth2Session`
 
 `client_id = 'your_client_id'`
+
 `redirect_uri = 'your_redirect_uri'`
+
 `authorization_base_url = 'https://provider.com/oauth2/authorize'`
 
 `oauth = OAuth2Session(client_id, redirect_uri=redirect_uri)`
+
 `authorization_url, state = oauth.authorization_url(authorization_base_url)`
 
 `print(f'Please go to {authorization_url} and authorize access.')`
@@ -34,18 +37,24 @@ python
 python
 
 `redirect_response = input('Paste the full redirect URL here: ')`
+
 `token_url = 'https://provider.com/oauth2/token'`
+
 `client_secret = 'your_client_secret'`
 
-`token = oauth.fetch_token(token_url, authorization_response=redirect_response,`
-                          `client_secret=client_secret)`
+`token = oauth.fetch_token(token_url, authorization_response=redirect_response,` 
+
+`client_secret=client_secret)`
 
 `print(f'Token: {token}')`
-Step 3: Access protected resources:
+
+
+### Step 3: Access protected resources:
 
 python
 
 `protected_url = 'https://provider.com/api/resource'`
+
 `response = oauth.get(protected_url)`
 
 `print(response.content)`
