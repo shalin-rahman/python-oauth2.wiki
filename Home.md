@@ -1,4 +1,4 @@
-# Welcome to the python-oauth2 wiki!
+# Implementing python-oauth2!
 
 OAuth 2.0 is an authorization framework that allows third-party services to exchange authentication credentials without exposing the user's password. It is widely used for secure authorization in web and mobile applications. Implementing OAuth 2.0 in Python and .NET involves setting up client applications that can request and handle tokens from an authorization server.
 
