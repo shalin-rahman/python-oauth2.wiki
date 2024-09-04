@@ -1,20 +1,22 @@
-Welcome to the python-oauth2 wiki!
+# Welcome to the python-oauth2 wiki!
 
 OAuth 2.0 is an authorization framework that allows third-party services to exchange authentication credentials without exposing the user's password. It is widely used for secure authorization in web and mobile applications. Implementing OAuth 2.0 in Python and .NET involves setting up client applications that can request and handle tokens from an authorization server.
 
-Implementing OAuth 2.0 in Python
-Install Required Libraries:
-
-Use requests or httpx for HTTP requests. Use requests-oauthlib or authlib for OAuth 2.0 support.
+## Implementing OAuth 2.0 in Python
+Install Required Libraries: Use requests or httpx for HTTP requests. Use requests-oauthlib or authlib for OAuth 2.0 support.
 
 bash
+
+***
+
 `pip install requests requests-oauthlib`
 
-OAuth 2.0 Authorization Code Flow:
+## OAuth 2.0 Authorization Code Flow:
 
-Step 1: Redirect the user to the authorization server:
+### Step 1: Redirect the user to the authorization server:
 
 python
+
 `from requests_oauthlib import OAuth2Session`
 
 `client_id = 'your_client_id'`
@@ -27,9 +29,10 @@ python
 `print(f'Please go to {authorization_url} and authorize access.')`
 
 
-Step 2: Handle the redirect back from the server:
+### Step 2: Handle the redirect back from the server:
 
 python
+
 `redirect_response = input('Paste the full redirect URL here: ')`
 `token_url = 'https://provider.com/oauth2/token'`
 `client_secret = 'your_client_secret'`
