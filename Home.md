@@ -64,3 +64,20 @@ Handling the callback with the authorization code.
 Exchanging the authorization code for an access token.
 Using the access token to access protected resources.
 By following these steps, you can implement OAuth 2.0 authorization in both Python and .NET applications.
+
+
+## Sample Data to verify:
+
+`POST https://authorization-server.com/token
+
+grant_type=authorization_code
+&client_id=ievbVriU8UDh66gfFlouzzPw
+&client_secret=5r0ULK9n8BNy46Dj8GziGc8bwdW19yv5PJez1JZFOf-JyPiC
+&redirect_uri=https://www.oauth.com/playground/authorization-code.html
+&code=9tjZ5zYpJjBlZfsj02XQdjWgZGnEutP3gGnAARkHusW7riay`
+
+### Credential
+user=expensive-gnu@example.com
+password=Clean-Hamster-57
+client_id=ievbVriU8UDh66gfFlouzzPw
+client_secret=5r0ULK9n8BNy46Dj8GziGc8bwdW19yv5PJez1JZFOf-JyPiC
