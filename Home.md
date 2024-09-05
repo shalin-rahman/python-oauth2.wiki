@@ -68,16 +68,20 @@ By following these steps, you can implement OAuth 2.0 authorization in both Pyth
 
 ## Sample Data to verify:
 
-`POST https://authorization-server.com/token
+_> POST https://authorization-server.com/token_
 
-grant_type=authorization_code
-&client_id=ievbVriU8UDh66gfFlouzzPw
-&client_secret=5r0ULK9n8BNy46Dj8GziGc8bwdW19yv5PJez1JZFOf-JyPiC
-&redirect_uri=https://www.oauth.com/playground/authorization-code.html
-&code=9tjZ5zYpJjBlZfsj02XQdjWgZGnEutP3gGnAARkHusW7riay`
+_> grant_type=authorization_code_
+_> &client_id=ievbVriU8UDh66gfFlouzzPw_
+_> &client_secret=5r0ULK9n8BNy46Dj8GziGc8bwdW19yv5PJez1JZFOf-JyPiC_
+_> &redirect_uri=https://www.oauth.com/playground/authorization-code.html_
+_> &code=9tjZ5zYpJjBlZfsj02XQdjWgZGnEutP3gGnAARkHusW7riay_
 
 ### Credential
+
 user=expensive-gnu@example.com
+
 password=Clean-Hamster-57
+
 client_id=ievbVriU8UDh66gfFlouzzPw
+
 client_secret=5r0ULK9n8BNy46Dj8GziGc8bwdW19yv5PJez1JZFOf-JyPiC
